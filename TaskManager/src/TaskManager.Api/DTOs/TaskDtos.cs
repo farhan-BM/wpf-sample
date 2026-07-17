@@ -1,0 +1,5 @@
+namespace TaskManager.Api.DTOs;
+
+public record CreateTaskRequest(string Title, string? Description, DateTime? DueDate);
+public record UpdateTaskRequest(string Title, string? Description, bool IsCompleted, DateTime? DueDate);
+public record TaskResponse(int Id, string Title, string? Description, bool IsCompleted, DateTime CreatedAt, DateTime? DueDate);

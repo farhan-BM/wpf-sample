@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TaskManager.Api/TaskManager.Api.csproj" />
+    <Project Path="src/TaskManager.Wpf/TaskManager.Wpf.csproj" />
+  </Folder>
+  <Project Path="TaskManager.Api.Tests/TaskManager.Api.Tests.csproj" />
+</Solution>
